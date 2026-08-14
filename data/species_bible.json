@@ -1,0 +1,646 @@
+{
+  "schema_version": "0.2",
+  "identity": {},
+  "taxonomy": {},
+  "biology": {
+    "curated_text": null
+  },
+  "deep_history": {
+    "timeline": []
+  },
+  "paleontology": {
+    "fossils": []
+  },
+  "genome": {
+    "genome_size_bp": 84512609,
+    "sequence_count": 16,
+    "gc_percent": 45.42629964245927,
+    "n_percent": 0.5364359299332482,
+    "n50_bp": 7362381,
+    "l50": 4,
+    "sequences": [
+      {
+        "sequence_id": "CM016762.1",
+        "description": "CM016762.1 Steinernema carpocapsae strain ALL chromosome X, whole genome shotgun sequence",
+        "length_bp": 20922283,
+        "gc_percent": 45.20679220331739,
+        "n_percent": 0.128738340839764
+      },
+      {
+        "sequence_id": "AZBU02000002.1",
+        "description": "AZBU02000002.1 Steinernema carpocapsae strain ALL scaffold1, whole genome shotgun sequence",
+        "length_bp": 10667315,
+        "gc_percent": 46.98627536545044,
+        "n_percent": 0.2659150873485971
+      },
+      {
+        "sequence_id": "AZBU02000011.1",
+        "description": "AZBU02000011.1 Steinernema carpocapsae strain ALL scaffold10, whole genome shotgun sequence",
+        "length_bp": 3583767,
+        "gc_percent": 47.452917558535475,
+        "n_percent": 0.7341158060777947
+      },
+      {
+        "sequence_id": "AZBU02000012.1",
+        "description": "AZBU02000012.1 Steinernema carpocapsae strain ALL scaffold11, whole genome shotgun sequence",
+        "length_bp": 1806464,
+        "gc_percent": 46.07061087295401,
+        "n_percent": 1.2757519662722312
+      },
+      {
+        "sequence_id": "AZBU02000013.1",
+        "description": "AZBU02000013.1 Steinernema carpocapsae strain ALL scaffold12, whole genome shotgun sequence",
+        "length_bp": 1744715,
+        "gc_percent": 45.28659408556698,
+        "n_percent": 0.0
+      },
+      {
+        "sequence_id": "AZBU02000014.1",
+        "description": "AZBU02000014.1 Steinernema carpocapsae strain ALL scaffold13, whole genome shotgun sequence",
+        "length_bp": 1168849,
+        "gc_percent": 43.884881622861464,
+        "n_percent": 0.0
+      },
+      {
+        "sequence_id": "AZBU02000015.1",
+        "description": "AZBU02000015.1 Steinernema carpocapsae strain ALL scaffold14, whole genome shotgun sequence",
+        "length_bp": 375282,
+        "gc_percent": 42.35854637312741,
+        "n_percent": 0.0
+      },
+      {
+        "sequence_id": "AZBU02000016.1",
+        "description": "AZBU02000016.1 Steinernema carpocapsae strain ALL scaffold15, whole genome shotgun sequence",
+        "length_bp": 207283,
+        "gc_percent": 42.01598780411322,
+        "n_percent": 0.0
+      },
+      {
+        "sequence_id": "AZBU02000003.1",
+        "description": "AZBU02000003.1 Steinernema carpocapsae strain ALL scaffold2, whole genome shotgun sequence",
+        "length_bp": 7849269,
+        "gc_percent": 44.776003982026864,
+        "n_percent": 0.006357279894471702
+      },
+      {
+        "sequence_id": "AZBU02000004.1",
+        "description": "AZBU02000004.1 Steinernema carpocapsae strain ALL scaffold3, whole genome shotgun sequence",
+        "length_bp": 7362381,
+        "gc_percent": 47.16320712008792,
+        "n_percent": 0.21058404882876883
+      },
+      {
+        "sequence_id": "AZBU02000005.1",
+        "description": "AZBU02000005.1 Steinernema carpocapsae strain ALL scaffold4, whole genome shotgun sequence",
+        "length_bp": 6281995,
+        "gc_percent": 46.09631176083394,
+        "n_percent": 0.0
+      },
+      {
+        "sequence_id": "AZBU02000006.1",
+        "description": "AZBU02000006.1 Steinernema carpocapsae strain ALL scaffold5, whole genome shotgun sequence",
+        "length_bp": 5918336,
+        "gc_percent": 42.230501951899996,
+        "n_percent": 5.604294855851374
+      },
+      {
+        "sequence_id": "AZBU02000008.1",
+        "description": "AZBU02000008.1 Steinernema carpocapsae strain ALL scaffold6, whole genome shotgun sequence",
+        "length_bp": 4503743,
+        "gc_percent": 46.90445258532736,
+        "n_percent": 0.011479340628450602
+      },
+      {
+        "sequence_id": "AZBU02000007.1",
+        "description": "AZBU02000007.1 Steinernema carpocapsae strain ALL scaffold7, whole genome shotgun sequence",
+        "length_bp": 4445334,
+        "gc_percent": 43.177430537277964,
+        "n_percent": 0.011225253265558899
+      },
+      {
+        "sequence_id": "AZBU02000009.1",
+        "description": "AZBU02000009.1 Steinernema carpocapsae strain ALL scaffold8, whole genome shotgun sequence",
+        "length_bp": 4020605,
+        "gc_percent": 44.42634877089393,
+        "n_percent": 0.0
+      },
+      {
+        "sequence_id": "AZBU02000010.1",
+        "description": "AZBU02000010.1 Steinernema carpocapsae strain ALL scaffold9, whole genome shotgun sequence",
+        "length_bp": 3654988,
+        "gc_percent": 44.82715127929285,
+        "n_percent": 0.0
+      }
+    ],
+    "gene_count": 30821,
+    "mean_gene_length_bp": 2191.2888614905423,
+    "median_gene_length_bp": 1865.0,
+    "genes_per_chromosome": [
+      {
+        "seqid": "AZBU02000002.1",
+        "gene_count": 4177,
+        "mean_gene_length_bp": 2173.168781422073,
+        "median_gene_length_bp": 1809.0,
+        "chromosome_length_bp": 10667315,
+        "genes_per_mb": 391.5699498889833
+      },
+      {
+        "seqid": "AZBU02000003.1",
+        "gene_count": 2984,
+        "mean_gene_length_bp": 2093.1484584450404,
+        "median_gene_length_bp": 1809.0,
+        "chromosome_length_bp": 7849269,
+        "genes_per_mb": 380.16278968143405
+      },
+      {
+        "seqid": "AZBU02000004.1",
+        "gene_count": 2988,
+        "mean_gene_length_bp": 2074.904283801874,
+        "median_gene_length_bp": 1791.5,
+        "chromosome_length_bp": 7362381,
+        "genes_per_mb": 405.8469671699957
+      },
+      {
+        "seqid": "AZBU02000005.1",
+        "gene_count": 2258,
+        "mean_gene_length_bp": 2218.881753764393,
+        "median_gene_length_bp": 1875.0,
+        "chromosome_length_bp": 6281995,
+        "genes_per_mb": 359.4399549824538
+      },
+      {
+        "seqid": "AZBU02000006.1",
+        "gene_count": 2075,
+        "mean_gene_length_bp": 2080.470843373494,
+        "median_gene_length_bp": 1819.0,
+        "chromosome_length_bp": 5918336,
+        "genes_per_mb": 350.6053052749962
+      },
+      {
+        "seqid": "AZBU02000007.1",
+        "gene_count": 1594,
+        "mean_gene_length_bp": 2112.0715181932246,
+        "median_gene_length_bp": 1796.0,
+        "chromosome_length_bp": 4445334,
+        "genes_per_mb": 358.578230567152
+      },
+      {
+        "seqid": "AZBU02000008.1",
+        "gene_count": 1812,
+        "mean_gene_length_bp": 2083.590507726269,
+        "median_gene_length_bp": 1751.5,
+        "chromosome_length_bp": 4503743,
+        "genes_per_mb": 402.33201583660525
+      },
+      {
+        "seqid": "AZBU02000009.1",
+        "gene_count": 1373,
+        "mean_gene_length_bp": 2190.0997815003643,
+        "median_gene_length_bp": 1852.0,
+        "chromosome_length_bp": 4020605,
+        "genes_per_mb": 341.49089502699223
+      },
+      {
+        "seqid": "AZBU02000010.1",
+        "gene_count": 1471,
+        "mean_gene_length_bp": 1913.8953093133923,
+        "median_gene_length_bp": 1666.0,
+        "chromosome_length_bp": 3654988,
+        "genes_per_mb": 402.463701659212
+      },
+      {
+        "seqid": "AZBU02000011.1",
+        "gene_count": 1503,
+        "mean_gene_length_bp": 2004.4604125083167,
+        "median_gene_length_bp": 1775.0,
+        "chromosome_length_bp": 3583767,
+        "genes_per_mb": 419.3911043882038
+      },
+      {
+        "seqid": "AZBU02000012.1",
+        "gene_count": 724,
+        "mean_gene_length_bp": 2058.0234806629833,
+        "median_gene_length_bp": 1712.0,
+        "chromosome_length_bp": 1806464,
+        "genes_per_mb": 400.7829660596613
+      },
+      {
+        "seqid": "AZBU02000013.1",
+        "gene_count": 586,
+        "mean_gene_length_bp": 2307.467576791809,
+        "median_gene_length_bp": 1906.0,
+        "chromosome_length_bp": 1744715,
+        "genes_per_mb": 335.8714747107694
+      },
+      {
+        "seqid": "AZBU02000014.1",
+        "gene_count": 426,
+        "mean_gene_length_bp": 2112.9272300469484,
+        "median_gene_length_bp": 1774.0,
+        "chromosome_length_bp": 1168849,
+        "genes_per_mb": 364.46110661000694
+      },
+      {
+        "seqid": "AZBU02000015.1",
+        "gene_count": 133,
+        "mean_gene_length_bp": 2040.0601503759399,
+        "median_gene_length_bp": 1805.0,
+        "chromosome_length_bp": 375282,
+        "genes_per_mb": 354.40015774804016
+      },
+      {
+        "seqid": "AZBU02000016.1",
+        "gene_count": 72,
+        "mean_gene_length_bp": 2299.972222222222,
+        "median_gene_length_bp": 1932.0,
+        "chromosome_length_bp": 207283,
+        "genes_per_mb": 347.35120583935975
+      },
+      {
+        "seqid": "CM016762.1",
+        "gene_count": 6645,
+        "mean_gene_length_bp": 2487.739653875094,
+        "median_gene_length_bp": 2065.0,
+        "chromosome_length_bp": 20922283,
+        "genes_per_mb": 317.6039632003831
+      }
+    ],
+    "_provenance": {
+      "pipeline": "genomex-analysis",
+      "pipeline_version": "0.2.0",
+      "generated_at": "2026-08-14T19:12:57.631420+00:00",
+      "method": "FASTA sequence statistics + GFF/GTF structural annotation summary",
+      "source_files": [
+        {
+          "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/genome.fa",
+          "sha256": "993fac13fd750eeb23b1f88a18d2b35df5320c2f4ea5c4a39fb6eff74490d199",
+          "size_bytes": 85570501
+        },
+        {
+          "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/annotation.gff3",
+          "sha256": "2d091dbf338e06252ad0867bc42bc144bb97e3f7cdd7d7f4b669c61f7aa211e4",
+          "size_bytes": 91578213
+        }
+      ]
+    }
+  },
+  "assembly_sequences": {
+    "assembly": {
+      "sequence_count": 16,
+      "chromosome_count": 0,
+      "scaffold_count": 15,
+      "contig_count": 0,
+      "unknown_count": 1
+    },
+    "sequences": [
+      {
+        "accession": "CM016762.1",
+        "display_name": "X",
+        "sequence_type": "unknown",
+        "description": "CM016762.1 Steinernema carpocapsae strain ALL chromosome X, whole genome shotgun sequence",
+        "length_bp": 20922283,
+        "gc_percent": 45.20679220331739,
+        "n_percent": 0.128738340839764,
+        "gene_count": 6645,
+        "genes_per_mb": 317.6039632003831,
+        "mean_gene_length_bp": 2487.739653875094,
+        "median_gene_length_bp": 2065.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000002.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000002.1 Steinernema carpocapsae strain ALL scaffold1, whole genome shotgun sequence",
+        "length_bp": 10667315,
+        "gc_percent": 46.98627536545044,
+        "n_percent": 0.2659150873485971,
+        "gene_count": 4177,
+        "genes_per_mb": 391.5699498889833,
+        "mean_gene_length_bp": 2173.168781422073,
+        "median_gene_length_bp": 1809.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000011.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000011.1 Steinernema carpocapsae strain ALL scaffold10, whole genome shotgun sequence",
+        "length_bp": 3583767,
+        "gc_percent": 47.452917558535475,
+        "n_percent": 0.7341158060777947,
+        "gene_count": 1503,
+        "genes_per_mb": 419.3911043882038,
+        "mean_gene_length_bp": 2004.4604125083167,
+        "median_gene_length_bp": 1775.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000012.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000012.1 Steinernema carpocapsae strain ALL scaffold11, whole genome shotgun sequence",
+        "length_bp": 1806464,
+        "gc_percent": 46.07061087295401,
+        "n_percent": 1.2757519662722312,
+        "gene_count": 724,
+        "genes_per_mb": 400.7829660596613,
+        "mean_gene_length_bp": 2058.0234806629833,
+        "median_gene_length_bp": 1712.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000013.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000013.1 Steinernema carpocapsae strain ALL scaffold12, whole genome shotgun sequence",
+        "length_bp": 1744715,
+        "gc_percent": 45.28659408556698,
+        "n_percent": 0.0,
+        "gene_count": 586,
+        "genes_per_mb": 335.8714747107694,
+        "mean_gene_length_bp": 2307.467576791809,
+        "median_gene_length_bp": 1906.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000014.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000014.1 Steinernema carpocapsae strain ALL scaffold13, whole genome shotgun sequence",
+        "length_bp": 1168849,
+        "gc_percent": 43.884881622861464,
+        "n_percent": 0.0,
+        "gene_count": 426,
+        "genes_per_mb": 364.46110661000694,
+        "mean_gene_length_bp": 2112.9272300469484,
+        "median_gene_length_bp": 1774.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000015.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000015.1 Steinernema carpocapsae strain ALL scaffold14, whole genome shotgun sequence",
+        "length_bp": 375282,
+        "gc_percent": 42.35854637312741,
+        "n_percent": 0.0,
+        "gene_count": 133,
+        "genes_per_mb": 354.40015774804016,
+        "mean_gene_length_bp": 2040.0601503759399,
+        "median_gene_length_bp": 1805.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000016.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000016.1 Steinernema carpocapsae strain ALL scaffold15, whole genome shotgun sequence",
+        "length_bp": 207283,
+        "gc_percent": 42.01598780411322,
+        "n_percent": 0.0,
+        "gene_count": 72,
+        "genes_per_mb": 347.35120583935975,
+        "mean_gene_length_bp": 2299.972222222222,
+        "median_gene_length_bp": 1932.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000003.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000003.1 Steinernema carpocapsae strain ALL scaffold2, whole genome shotgun sequence",
+        "length_bp": 7849269,
+        "gc_percent": 44.776003982026864,
+        "n_percent": 0.006357279894471702,
+        "gene_count": 2984,
+        "genes_per_mb": 380.16278968143405,
+        "mean_gene_length_bp": 2093.1484584450404,
+        "median_gene_length_bp": 1809.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000004.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000004.1 Steinernema carpocapsae strain ALL scaffold3, whole genome shotgun sequence",
+        "length_bp": 7362381,
+        "gc_percent": 47.16320712008792,
+        "n_percent": 0.21058404882876883,
+        "gene_count": 2988,
+        "genes_per_mb": 405.8469671699957,
+        "mean_gene_length_bp": 2074.904283801874,
+        "median_gene_length_bp": 1791.5,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000005.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000005.1 Steinernema carpocapsae strain ALL scaffold4, whole genome shotgun sequence",
+        "length_bp": 6281995,
+        "gc_percent": 46.09631176083394,
+        "n_percent": 0.0,
+        "gene_count": 2258,
+        "genes_per_mb": 359.4399549824538,
+        "mean_gene_length_bp": 2218.881753764393,
+        "median_gene_length_bp": 1875.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000006.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000006.1 Steinernema carpocapsae strain ALL scaffold5, whole genome shotgun sequence",
+        "length_bp": 5918336,
+        "gc_percent": 42.230501951899996,
+        "n_percent": 5.604294855851374,
+        "gene_count": 2075,
+        "genes_per_mb": 350.6053052749962,
+        "mean_gene_length_bp": 2080.470843373494,
+        "median_gene_length_bp": 1819.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000008.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000008.1 Steinernema carpocapsae strain ALL scaffold6, whole genome shotgun sequence",
+        "length_bp": 4503743,
+        "gc_percent": 46.90445258532736,
+        "n_percent": 0.011479340628450602,
+        "gene_count": 1812,
+        "genes_per_mb": 402.33201583660525,
+        "mean_gene_length_bp": 2083.590507726269,
+        "median_gene_length_bp": 1751.5,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000007.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000007.1 Steinernema carpocapsae strain ALL scaffold7, whole genome shotgun sequence",
+        "length_bp": 4445334,
+        "gc_percent": 43.177430537277964,
+        "n_percent": 0.011225253265558899,
+        "gene_count": 1594,
+        "genes_per_mb": 358.578230567152,
+        "mean_gene_length_bp": 2112.0715181932246,
+        "median_gene_length_bp": 1796.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000009.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000009.1 Steinernema carpocapsae strain ALL scaffold8, whole genome shotgun sequence",
+        "length_bp": 4020605,
+        "gc_percent": 44.42634877089393,
+        "n_percent": 0.0,
+        "gene_count": 1373,
+        "genes_per_mb": 341.49089502699223,
+        "mean_gene_length_bp": 2190.0997815003643,
+        "median_gene_length_bp": 1852.0,
+        "matched_sequence_report": true
+      },
+      {
+        "accession": "AZBU02000010.1",
+        "display_name": "Un",
+        "sequence_type": "scaffold",
+        "description": "AZBU02000010.1 Steinernema carpocapsae strain ALL scaffold9, whole genome shotgun sequence",
+        "length_bp": 3654988,
+        "gc_percent": 44.82715127929285,
+        "n_percent": 0.0,
+        "gene_count": 1471,
+        "genes_per_mb": 402.463701659212,
+        "mean_gene_length_bp": 1913.8953093133923,
+        "median_gene_length_bp": 1666.0,
+        "matched_sequence_report": true
+      }
+    ],
+    "warnings": {
+      "genome_sequences_missing_from_sequence_report": [],
+      "sequence_report_accessions_not_in_genome_fasta": []
+    },
+    "_provenance": {
+      "pipeline": "genomex-analysis",
+      "pipeline_version": "0.2.0",
+      "generated_at": "2026-08-14T19:12:57.899152+00:00",
+      "method": "merge NCBI sequence_report.jsonl metadata with GENOMEX genome-derived sequence statistics",
+      "source_files": [
+        {
+          "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/sequence_report.jsonl",
+          "sha256": "9899e2cb97f5430c64dafebbed75ad2ac016e021afadbbe17339795274fa81b8",
+          "size_bytes": 4144
+        },
+        {
+          "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/generated/genome_summary.json",
+          "sha256": "b881d56ea98346f9d0cf831314a772f4307190d2f9994c2918cfdaa4aea4910a",
+          "size_bytes": 9100
+        }
+      ]
+    }
+  },
+  "genes": {
+    "gene_count": 30821,
+    "genes_with_function_table_match": 0,
+    "genes_with_protein_sequence": 0,
+    "genes_with_cds_sequence": 0,
+    "genes_with_transcript_sequence": 0,
+    "_provenance": {
+      "pipeline": "genomex-analysis",
+      "pipeline_version": "0.2.0",
+      "generated_at": "2026-08-14T19:13:03.958941+00:00",
+      "method": "join structural gene annotations with functional annotations and sequence availability",
+      "source_files": [
+        {
+          "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/annotation.gff3",
+          "sha256": "2d091dbf338e06252ad0867bc42bc144bb97e3f7cdd7d7f4b669c61f7aa211e4",
+          "size_bytes": 91578213
+        },
+        {
+          "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/proteins.fa",
+          "sha256": "4a2d1fe8fa56d30e1add685053abcc302436989c71f6fdf75a0ab7bcca249294",
+          "size_bytes": 14123100
+        },
+        {
+          "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/cds.fa",
+          "sha256": "f495b0459a22ac7bb6f4e6c6f0d7ce2095c26c56d1e7bc83604c1de2ca23c088",
+          "size_bytes": 42762841
+        }
+      ]
+    }
+  },
+  "genome_history": {},
+  "references": [],
+  "manifest": {
+    "biology": false,
+    "deep_history": false,
+    "paleontology": false,
+    "tree_of_life": false,
+    "genome": true,
+    "chromosomes": true,
+    "genes": true,
+    "proteins": true,
+    "assembly_metadata": true,
+    "genome_history": false,
+    "mitochondria": false,
+    "variation": false,
+    "geography": false
+  },
+  "knowledge_gaps": [
+    {
+      "module": "paleontology",
+      "status": "not_integrated",
+      "description": "No fossil dataset integrated"
+    },
+    {
+      "module": "tree_of_life",
+      "status": "not_integrated",
+      "description": "No species tree integrated"
+    },
+    {
+      "module": "genome_history",
+      "status": "not_integrated",
+      "description": "No local genealogy/TMRCA dataset integrated"
+    },
+    {
+      "module": "variation",
+      "status": "not_integrated",
+      "description": "No population VCF integrated"
+    },
+    {
+      "module": "geography",
+      "status": "not_integrated",
+      "description": "No occurrence/geography dataset integrated"
+    }
+  ],
+  "_provenance": {
+    "pipeline": "genomex-analysis",
+    "pipeline_version": "0.2.0",
+    "generated_at": "2026-08-14T19:13:04.251088+00:00",
+    "method": "assemble normalized GENOMEX Species Bible from curated and derived modules",
+    "source_files": [
+      {
+        "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/generated/manifest.json",
+        "sha256": "c4f801724af2a8b3aa87872fca6f87bba0040503ba40e1498857296141dc190a",
+        "size_bytes": 2242
+      },
+      {
+        "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/generated/genome_summary.json",
+        "sha256": "b881d56ea98346f9d0cf831314a772f4307190d2f9994c2918cfdaa4aea4910a",
+        "size_bytes": 9100
+      },
+      {
+        "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/generated/assembly_sequences.json",
+        "sha256": "6a81d26b65cfba252dd856651f4af5e65ef9dd792e24557ec9d96ac82fd2ccb2",
+        "size_bytes": 9382
+      },
+      {
+        "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/generated/genes_summary.json",
+        "sha256": "6333c5f3fb70bf87969b60390970993a74394ff92e0c46120023c77ee78e74a2",
+        "size_bytes": 1135
+      }
+    ]
+  }
+}

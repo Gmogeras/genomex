@@ -1,0 +1,30 @@
+{
+  "gene_count": 30821,
+  "genes_with_function_table_match": 0,
+  "genes_with_protein_sequence": 0,
+  "genes_with_cds_sequence": 0,
+  "genes_with_transcript_sequence": 0,
+  "_provenance": {
+    "pipeline": "genomex-analysis",
+    "pipeline_version": "0.2.0",
+    "generated_at": "2026-08-14T19:13:03.958941+00:00",
+    "method": "join structural gene annotations with functional annotations and sequence availability",
+    "source_files": [
+      {
+        "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/annotation.gff3",
+        "sha256": "2d091dbf338e06252ad0867bc42bc144bb97e3f7cdd7d7f4b669c61f7aa211e4",
+        "size_bytes": 91578213
+      },
+      {
+        "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/proteins.fa",
+        "sha256": "4a2d1fe8fa56d30e1add685053abcc302436989c71f6fdf75a0ab7bcca249294",
+        "size_bytes": 14123100
+      },
+      {
+        "path": "/home/g2wx/Genomex/data/species/steinernema_carpocapsae/genome/cds.fa",
+        "sha256": "f495b0459a22ac7bb6f4e6c6f0d7ce2095c26c56d1e7bc83604c1de2ca23c088",
+        "size_bytes": 42762841
+      }
+    ]
+  }
+}

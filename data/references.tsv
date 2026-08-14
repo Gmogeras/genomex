@@ -1,0 +1,17 @@
+reference_id	authors	year	title	journal	doi	pmid	source_type
+REF001	Howard RJ et al.	2022	The Ediacaran origin of Ecdysozoa: integrating fossil and phylogenomic data	Journal of the Geological Society			deep_lineage_review
+REF002	Baliński A et al.	2013	Traces of marine nematodes from 470 million years old Ordovician rocks	Acta Palaeontologica Polonica			trace_fossil
+REF003	Poinar GO Jr, Kerp H, Hass H	2008	Palaeonema phyticum gen. n., sp. n. (Nematoda: Palaeonematidae fam. n.), a Devonian nematode associated with early land plants	Nematology			body_fossil
+REF004	Poinar GO Jr	2015	The Geological Record of Parasitic Nematode Evolution	Advances in Parasitology		26597065	fossil_review
+REF005	Poinar GO Jr, Acra A, Acra F	1994	Earliest fossil nematode (Mermithidae) in Cretaceous Lebanese amber	Fundamental and Applied Nematology			fossil_in_host
+REF006	Poinar GO Jr	2015	The Geological Record of Parasitic Nematode Evolution	Advances in Parasitology		26597065	fossil_review
+REF007	Půža V et al.	2024	Systematics and phylogeny of the entomopathogenic nematobacterial complexes Steinernema–Xenorhabdus and Heterorhabditis–Photorhabdus				systematics_review
+REF008	Stock SP et al.	2001	Phylogeny of Steinernema inferred from ribosomal DNA and morphological characters	Journal of Parasitology			molecular_phylogeny
+REF009	Poinar GO Jr	2012	History of Entomopathogenic Nematology	Journal of Nematology			historical_review
+REF010	Weiser J	1955	Neoaplectana carpocapsae — original species description				original_taxonomy
+REF011	Goodrich-Blair H, Clarke DJ	2007	Mutualism and pathogenesis in Xenorhabdus and Photorhabdus: two roads to the same destination	Molecular Microbiology / review context	10.1111/j.1365-2958.2007.05793.x	17553732	symbiosis_review
+REF012	Nadler SA et al.	2006	The complete mitochondrial genome of the entomopathogenic nematode Steinernema carpocapsae: insights into nematode mitochondrial DNA evolution and phylogeny	Journal of Molecular Evolution		16474981	mitochondrial_genome
+REF013	Dillman AR et al.	2015	Comparative genomics of Steinernema reveals deeply conserved gene regulatory networks	Genome Biology	10.1186/s13059-015-0746-6		comparative_genomics
+REF014	Rougon-Cardoso A et al.	2016	The genome, transcriptome, and proteome of the nematode Steinernema carpocapsae: evolutionary signatures of a pathogenic lifestyle	Scientific Reports	10.1038/srep37536		multiomics
+REF015	Serra L et al.	2019	Hybrid Assembly of the Genome of the Entomopathogenic Nematode Steinernema carpocapsae Identifies the X-Chromosome				hybrid_genome
+REF016	Kaplan F et al.	2020	Conspecific and heterospecific pheromones stimulate dispersal of entomopathogenic nematodes during quiescence	Scientific Reports	10.1038/s41598-020-62817-y	32235877	behavior

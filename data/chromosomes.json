@@ -1,0 +1,114 @@
+[
+  {
+    "sequence_id": "CM016762.1",
+    "description": "CM016762.1 Steinernema carpocapsae strain ALL chromosome X, whole genome shotgun sequence",
+    "length_bp": 20922283,
+    "gc_percent": 45.20679220331739,
+    "n_percent": 0.128738340839764
+  },
+  {
+    "sequence_id": "AZBU02000002.1",
+    "description": "AZBU02000002.1 Steinernema carpocapsae strain ALL scaffold1, whole genome shotgun sequence",
+    "length_bp": 10667315,
+    "gc_percent": 46.98627536545044,
+    "n_percent": 0.2659150873485971
+  },
+  {
+    "sequence_id": "AZBU02000011.1",
+    "description": "AZBU02000011.1 Steinernema carpocapsae strain ALL scaffold10, whole genome shotgun sequence",
+    "length_bp": 3583767,
+    "gc_percent": 47.452917558535475,
+    "n_percent": 0.7341158060777947
+  },
+  {
+    "sequence_id": "AZBU02000012.1",
+    "description": "AZBU02000012.1 Steinernema carpocapsae strain ALL scaffold11, whole genome shotgun sequence",
+    "length_bp": 1806464,
+    "gc_percent": 46.07061087295401,
+    "n_percent": 1.2757519662722312
+  },
+  {
+    "sequence_id": "AZBU02000013.1",
+    "description": "AZBU02000013.1 Steinernema carpocapsae strain ALL scaffold12, whole genome shotgun sequence",
+    "length_bp": 1744715,
+    "gc_percent": 45.28659408556698,
+    "n_percent": 0.0
+  },
+  {
+    "sequence_id": "AZBU02000014.1",
+    "description": "AZBU02000014.1 Steinernema carpocapsae strain ALL scaffold13, whole genome shotgun sequence",
+    "length_bp": 1168849,
+    "gc_percent": 43.884881622861464,
+    "n_percent": 0.0
+  },
+  {
+    "sequence_id": "AZBU02000015.1",
+    "description": "AZBU02000015.1 Steinernema carpocapsae strain ALL scaffold14, whole genome shotgun sequence",
+    "length_bp": 375282,
+    "gc_percent": 42.35854637312741,
+    "n_percent": 0.0
+  },
+  {
+    "sequence_id": "AZBU02000016.1",
+    "description": "AZBU02000016.1 Steinernema carpocapsae strain ALL scaffold15, whole genome shotgun sequence",
+    "length_bp": 207283,
+    "gc_percent": 42.01598780411322,
+    "n_percent": 0.0
+  },
+  {
+    "sequence_id": "AZBU02000003.1",
+    "description": "AZBU02000003.1 Steinernema carpocapsae strain ALL scaffold2, whole genome shotgun sequence",
+    "length_bp": 7849269,
+    "gc_percent": 44.776003982026864,
+    "n_percent": 0.006357279894471702
+  },
+  {
+    "sequence_id": "AZBU02000004.1",
+    "description": "AZBU02000004.1 Steinernema carpocapsae strain ALL scaffold3, whole genome shotgun sequence",
+    "length_bp": 7362381,
+    "gc_percent": 47.16320712008792,
+    "n_percent": 0.21058404882876883
+  },
+  {
+    "sequence_id": "AZBU02000005.1",
+    "description": "AZBU02000005.1 Steinernema carpocapsae strain ALL scaffold4, whole genome shotgun sequence",
+    "length_bp": 6281995,
+    "gc_percent": 46.09631176083394,
+    "n_percent": 0.0
+  },
+  {
+    "sequence_id": "AZBU02000006.1",
+    "description": "AZBU02000006.1 Steinernema carpocapsae strain ALL scaffold5, whole genome shotgun sequence",
+    "length_bp": 5918336,
+    "gc_percent": 42.230501951899996,
+    "n_percent": 5.604294855851374
+  },
+  {
+    "sequence_id": "AZBU02000008.1",
+    "description": "AZBU02000008.1 Steinernema carpocapsae strain ALL scaffold6, whole genome shotgun sequence",
+    "length_bp": 4503743,
+    "gc_percent": 46.90445258532736,
+    "n_percent": 0.011479340628450602
+  },
+  {
+    "sequence_id": "AZBU02000007.1",
+    "description": "AZBU02000007.1 Steinernema carpocapsae strain ALL scaffold7, whole genome shotgun sequence",
+    "length_bp": 4445334,
+    "gc_percent": 43.177430537277964,
+    "n_percent": 0.011225253265558899
+  },
+  {
+    "sequence_id": "AZBU02000009.1",
+    "description": "AZBU02000009.1 Steinernema carpocapsae strain ALL scaffold8, whole genome shotgun sequence",
+    "length_bp": 4020605,
+    "gc_percent": 44.42634877089393,
+    "n_percent": 0.0
+  },
+  {
+    "sequence_id": "AZBU02000010.1",
+    "description": "AZBU02000010.1 Steinernema carpocapsae strain ALL scaffold9, whole genome shotgun sequence",
+    "length_bp": 3654988,
+    "gc_percent": 44.82715127929285,
+    "n_percent": 0.0
+  }
+]

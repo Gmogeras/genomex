@@ -1,0 +1,9 @@
+{
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "fasta_sequences": 16,
+    "gff_features": 388464
+  },
+  "ok": true
+}

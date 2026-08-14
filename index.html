@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GENOMEX — The Species Bible</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="noise"></div>
+<header>
+  <a class="brand" href="#top"><span>G</span> GENOMEX</a>
+  <nav><a href="#history">Deep history</a><a href="#tree">Tree of life</a><a href="#genome">Genome</a><a href="#unknown">Unknowns</a></nav>
+  <div class="status">MVP / SPECIES 001</div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="eyebrow">SPECIES BIBLE / NEMATODA / STEINERNEMATIDAE</div>
+  <h1><i>Steinernema<br>carpocapsae</i></h1>
+  <p class="lede">Enter an organism across scales — from deep time and evolutionary lineage to chromosome, region and gene.</p>
+  <div class="hero-actions"><a class="primary" href="#history">ENTER DEEP TIME ↓</a><a href="#genome">ENTER GENOME ↘</a></div>
+  <div class="metrics">
+    <div><b id="genomeSize">84.5</b><span>Mb genome</span></div>
+    <div><b id="geneCount">30,821</b><span>annotated genes</span></div>
+    <div><b>16</b><span>assembly sequences</span></div>
+    <div><b>1</b><span>identified chromosome</span></div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="section-index">00 / ORIENTATION</div>
+  <div><p class="big">A species is not a record in a database.</p><p>It is a history written at several scales at once: planetary, evolutionary, ecological and genomic. GENOMEX makes those scales explorable while keeping evidence, inference and uncertainty visible.</p></div>
+</section>
+
+<section id="history" class="history">
+  <div class="section-head"><div><span>01</span><h2>Deep History</h2></div><p>Move from the deep history of Nematoda to the scientific discovery and genomic era of <i>S. carpocapsae</i>.</p></div>
+  <div class="time-scale"><span>500 Ma</span><div></div><span>present</span></div>
+  <div id="timeline" class="timeline"></div>
+</section>
+
+<section id="tree" class="tree-section">
+ <div class="section-head"><div><span>02</span><h2>Tree of Life</h2></div><p>Your position is never lost. Every scale remains connected to the organism above it.</p></div>
+ <div class="tree">
+   <div class="node n1"><small>DOMAIN</small>Eukaryota</div>
+   <div class="line"></div><div class="node"><small>KINGDOM</small>Metazoa</div>
+   <div class="line"></div><div class="node"><small>SUPERPHYLUM</small>Ecdysozoa</div>
+   <div class="line"></div><div class="node"><small>PHYLUM</small>Nematoda</div>
+   <div class="line"></div><div class="node"><small>FAMILY</small>Steinernematidae</div>
+   <div class="line"></div><div class="node"><small>GENUS</small><i>Steinernema</i></div>
+   <div class="line"></div><div class="node focal"><small>SPECIES / YOU ARE HERE</small><i>Steinernema carpocapsae</i></div>
+ </div>
+ <p class="caution">LINEAGE CONTEXT ≠ SPECIES AGE <span>GENOMEX does not assign an unsupported origin date to this species.</span></p>
+</section>
+
+<section id="genome" class="genome">
+  <div class="section-head"><div><span>03</span><h2>Enter the Genome</h2></div><p>84.5 million bases become a navigable landscape. One sequence is identified as chromosome X; the remaining assembly sequences are scaffolds.</p></div>
+  <div class="genome-toolbar"><span>ASSEMBLY / ALL STRAIN · <b id="assemblyType">LOADING</b></span><span id="selectedInfo">SELECT A SEQUENCE</span></div>
+  <div id="sequenceBars" class="sequence-bars"></div>
+  <div id="sequencePanel" class="sequence-panel">
+    <div><small>SELECTED SEQUENCE</small><h3 id="selName">Chromosome X</h3><code id="selAcc">CM016762.1</code></div>
+    <div class="panel-stats"><div><b id="selLength"></b><span>length</span></div><div><b id="selGC"></b><span>GC</span></div><div><b id="selGenes"></b><span>genes</span></div><div><b id="selDensity"></b><span>genes / Mb</span></div></div>
+    <div class="track">
+      <div class="track-label">GENES · <span id="trackGeneCount"></span></div>
+      <div class="gene-mini-track" id="geneMiniTrack"></div>
+    </div>
+    <div class="future">GC / TMRCA TRACKS <span>available when window-level datasets are integrated</span></div>
+  </div>
+</section>
+
+
+<section id="genes" class="genes-section">
+  <div class="section-head"><div><span>04</span><h2>Gene Explorer</h2></div><p>Search the 30,821 structural gene annotations currently indexed by GENOMEX. Functional annotation remains explicitly separate until IDs are reconciled.</p></div>
+  <div class="gene-search-wrap">
+    <input id="geneSearch" type="search" placeholder="Search gene ID, sequence, name or description…">
+    <div id="geneResults" class="gene-results"></div>
+  </div>
+</section>
+
+<section id="unknown" class="unknown">
+ <div class="section-head"><div><span>05</span><h2>What we don't know</h2></div><p>Absence of evidence is displayed as knowledge — not silently filled with plausible-looking numbers.</p></div>
+ <div class="unknown-grid">
+  <article><span>UNKNOWN</span><h3>Origin of Steinernematidae</h3><p>No defensible absolute divergence date integrated yet.</p></article>
+  <article><span>UNKNOWN</span><h3>Origin of <i>S. carpocapsae</i></h3><p>1955 is its scientific description, not its biological origin.</p></article>
+  <article><span>OPEN QUESTION</span><h3>Mitonuclear history</h3><p>Which nuclear regions preserve genealogies comparable to the mitochondrial genome, and why?</p></article>
+ </div>
+</section>
+
+<section class="evidence">
+ <div class="section-index">06 / EVIDENCE LANGUAGE</div>
+ <div class="badges"><span>DIRECT EVIDENCE</span><span>FOSSIL EVIDENCE</span><span>GENOMIC INFERENCE</span><span>LINEAGE CONTEXT</span><span>GENOMEX ANALYSIS</span><span>UNKNOWN</span></div>
+ <p>Every claim should answer three questions: <b>What do we know?</b> <b>How do we know it?</b> <b>How certain are we?</b></p>
+</section>
+</main>
+<footer><div class="brand"><span>G</span> GENOMEX</div><p>The Species Bible · MVP 0.1</p><p>Exploring life from deep time to DNA.</p></footer>
+<script src="app.js"></script>
+
+<div id="geneModal" class="gene-modal">
+  <div class="gene-modal-inner">
+    <button class="close" data-close-gene>×</button>
+    <small>GENE BIBLE / CURRENT STRUCTURAL ANNOTATION</small>
+    <h2 id="geneId">Gene</h2>
+    <p class="gene-name" id="geneName"></p>
+    <div class="gene-meta"><code id="geneLoc"></code><span id="geneLength"></span></div>
+    <p id="geneDesc"></p>
+    <div class="knowledge-note"><b>DATA STATUS</b><span>Coordinates are real. Functional annotations and protein/CDS links are not yet reconciled in the current pipeline output, so GENOMEX does not infer them.</span></div>
+  </div>
+</div>
+
+</body></html>
